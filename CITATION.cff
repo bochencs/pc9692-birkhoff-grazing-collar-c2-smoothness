@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Automatic Smoothness and Grazing-Collar Rigidity for C^2 (and C^1) Convex Billiards (PC-9692)"
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc9692-birkhoff-grazing-collar-c2-smoothness"
+license: MIT
+date-released: "2026-12-26"
